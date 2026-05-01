@@ -1,0 +1,15 @@
+ html{
+                font-size: 22px;
+            }
+            body{
+                margin-left: 80px;
+                background-color: black;
+                color: white;
+            }
+            p {
+                margin-bottom: 0;
+            }
+            ol{
+                margin: 0;
+            }
+            
